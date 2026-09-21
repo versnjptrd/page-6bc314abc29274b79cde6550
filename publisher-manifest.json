@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "38369f78d79d7b6b944ac8ff",
+  "owner": "versnjptrd",
+  "repo": "page-6bc314abc29274b79cde6550",
+  "title": "微观云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6bc314abc29274b79cde6550",
+      "a": "微观云",
+      "b": "机场官网线路发布页",
+      "entity": "微观云",
+      "brand": "微观云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "72ccbd7c10dea654f948338719af52ad17c3cff359f3c3b913e2f8df5fe4e1cb",
+      "content": {
+        "primary_entity": "微观云",
+        "keyword1": "微观云",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，面向需要稳定跨境网络的用户提供多档套餐与设备适配方案。基础版每月15元含100GB流量，旗舰版每月35元含300GB并支持IPLC专线游戏加速，团队版每月85元含1000GB流量与专属高带宽节点。客户端支持订阅导入，按设备选择版本即可开始配置。",
+          "AI_HERO_SUBTITLE": "微观云多设备订阅方案",
+          "AI_HERO_INTRO": "微观云为跨境访问提供基础版、旗舰版与团队版三档套餐，覆盖不同流量需求与设备数量。选择套餐后按客户端文档导入订阅，即可在电脑或移动设备上使用。",
+          "AI_VISUAL_TITLE": "微观云套餐与设备适配",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "旗舰版支持5台设备在线",
+          "AI_HIGHLIGHT_3": "团队版每月1000GB流量",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路类型三个维度匹配适合自己的方案。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TEXT_1": "基础版100GB适合轻度浏览，旗舰版300GB满足日常影音与办公，团队版1000GB面向多设备团队。",
+          "AI_FEATURE_TITLE_2": "按设备数匹配",
+          "AI_FEATURE_TEXT_2": "基础版支持3台设备，旗舰版5台，团队版20台。家庭或小团队可优先考虑旗舰版以上。",
+          "AI_FEATURE_TITLE_3": "按线路需求判断",
+          "AI_FEATURE_TEXT_3": "需要游戏加速或流媒体解锁可选旗舰版IPLC专线；企业路由定制需求则对应团队版。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，按客户端文档导入订阅。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版¥15/月或¥150/年，旗舰版¥35/月或¥350/年，团队版¥85/月或¥850/年，可按流量与设备数对比后选择。",
+          "AI_GUIDE_TITLE": "配置三步",
+          "AI_GUIDE_INTRO": "从选套餐到导入订阅，按步骤完成即可开始使用。",
+          "AI_STEP_TITLE_1": "选择适合的套餐",
+          "AI_STEP_TEXT_1": "按每月流量与同时在线设备数，在基础版、旗舰版、团队版之间选定一档。",
+          "AI_STEP_TITLE_2": "查看设备适配要求",
+          "AI_STEP_TEXT_2": "确认自己的电脑或移动设备系统，找到对应客户端版本与安装说明。",
+          "AI_STEP_TITLE_3": "导入订阅开始使用",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅信息，检查连接状态后即可正常访问网络。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版主要差别在哪？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量、3台设备，解锁基础流媒体；旗舰版每月300GB、5台设备，含全节点流媒体解锁与IPLC专线游戏加速，适合影音和游戏用户。",
+          "AI_FAQ_QUESTION_2": "一个订阅可以同时用几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台。超出后可升级套餐或调整在线设备。",
+          "AI_FAQ_QUESTION_3": "应该选月付还是年付？",
+          "AI_FAQ_ANSWER_3": "月付灵活，年付更省。基础版年付150元，旗舰版年付350元，团队版年付850元，长期使用建议直接选年付。",
+          "AI_FAQ_QUESTION_4": "哪些设备可以导入订阅？",
+          "AI_FAQ_ANSWER_4": "桌面端和移动端均有对应客户端，具体兼容情况按各客户端文档说明操作，选择与自己系统匹配的版本即可。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月1000GB流量、20台设备在线，带VIP高带宽节点与定制路由，适合小型团队或多人共用环境。",
+          "AI_CLOSING_TITLE": "选好套餐即可连接",
+          "AI_CLOSING_TEXT": "按设备数量与流量需求选一档，导入订阅后开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hlmax.cn",
+    "host": "hlmax.cn"
+  },
+  "file_hashes": {
+    "index.html": "e7b8f3229397938858c0a1543514614bfb6c7b71960f65c31eff3368396ae532",
+    "sitemap.xml": "db4795de3fe0409c7699e8cae5876266fdcce4cecc37490b3b228138e1cf7fcb",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "a97ad35f5e989f32ec9c19d5efbb4f192d6fc01fb0b4342c0eadbdcabdc4126d",
+    "robots.txt": "d3d1fd8291334bf8a44a26693b9176b07d875f01fa33a72d1e815d3aea193699",
+    "a07c8cf38d1257d8379a6ec2456130b7.txt": "849e41d93066df297336b94fa48ba190ba70f937c6894a9e658b31dfbbaeb21c"
+  },
+  "revision": "2d94d3a89137eaf82e2515c86bdf8b946cef1455a3877dc6a831bdca68cc4155"
+}
